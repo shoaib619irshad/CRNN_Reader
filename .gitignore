@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model checkpoints / weights
+models/*.pth
+models/*.pt
+models/*.ckpt
+models/*.onnx
+
+# Dataset and sample images
+data/images/
+data/labels.csv
+predict/*.png
+predict/*.jpg
+predict/*.jpeg
+predict/*.webp
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
